@@ -1,6 +1,7 @@
 import { createFetchHandler } from '@alilc/lowcode-datasource-fetch-handler';
 // import CodeGenPlugin from '@alilc/lowcode-plugin-code-generator';
 import CodeEditorPlugin from '@felce/lowcode-plugin-code-editor';
+import '@felce/lowcode-plugin-code-editor/dist/index.css';
 import * as LowcodeEngine from '@felce/lowcode-engine';
 import { init, plugins } from '@felce/lowcode-engine';
 import UndoRedoPlugin from '@felce/lowcode-plugin-undo-redo';
@@ -133,8 +134,8 @@ async function registerPlugins() {
       fetch: createFetchHandler(),
     },
     simulatorUrl: [
-      'https://registry.npmmirror.com/@felce/lowcode-react-simulator-renderer/beta/files/dist/react-simulator-renderer.umd.js',
-      'https://registry.npmmirror.com/@felce/lowcode-react-simulator-renderer/beta/files/dist/react-simulator-renderer.css',
+      'https://registry.npmmirror.com/@felce/lowcode-react-simulator-renderer/1.5.0/files/dist/react-simulator-renderer.umd.js',
+      'https://registry.npmmirror.com/@felce/lowcode-react-simulator-renderer/1.5.0/files/dist/react-simulator-renderer.css',
     ],
     appHelper,
     enableContextMenu: true,

@@ -46,7 +46,7 @@ function InjectPlugin(ctx: IPublicModelPluginContext, options: IOptions = {}) {
   return {
     async init() {
       try {
-        const InjectedPluginContent = await import('http://localhost:4173/src/index.ts' as any);
+        const InjectedPluginContent = await import('http://182.61.32.186:5556/src/index.ts' as any);
         InjectedPlugin = InjectedPluginContent?.default;
       } catch (err) {
         console.error('Inject plugin load error', err);

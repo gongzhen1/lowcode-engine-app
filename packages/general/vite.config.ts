@@ -6,8 +6,10 @@ export default defineConfig({
   define: {
     'process.env': {},
   },
+  // base: '/proxy/5556/', // 新增：配置基础路径
   server: {
     port: 5556,
+    host: "0.0.0.0"
   },
   build: {
     rollupOptions: {
@@ -34,6 +36,6 @@ export default defineConfig({
       '@alilc/lowcode-designer': '@felce/lowcode-designer',
       '@alilc/lowcode-editor-core': '@felce/lowcode-core',
       '@alilc/lowcode-editor-skeleton': '@felce/lowcode-skeleton',
-    },
+        },
   },
 });
